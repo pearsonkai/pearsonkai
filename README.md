@@ -1,12 +1,9 @@
-*Hi there* 👋  
-Welcome to my profile 🙂  
-
-# About Me✨
+# About Me ✨
 **Kai Pearson**  
 Pronouns: he/him
 
 Interesting Facts:
-- 📖 I am a Computer Science Student at Dalhousie University in Halifax, NS.
+- 📖 Computer Science Student at Dalhousie University in Halifax, NS.
 - 💼 Junior Financial Analyst for the Department of Fisheries and Oceans Canada.
 - 🖼️ Passionate about computer graphics.
 - 🎬 Watch my YouTube Short on [lambertian diffuse lighting](https://www.youtube.com/shorts/YqueCP1wgCw)
