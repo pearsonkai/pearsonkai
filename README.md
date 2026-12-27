@@ -24,7 +24,7 @@ Reach out if you want to collaborate!
 - [Web Assembly Demo](https://pearsonkai.github.io/hybriddisplay/) available now!!
 <img src="hds_nrm_rasterized.png" alt="Polywag render through hybriddisplay" width="620">
 
-##  <img src="rp.png" alt="raspberry pi icon" width="32"> [Raspberry Pi Test](https://github.com/pearsonkai/Raspberry-Pi-Test)
+##  <img src="raspberrry_pi_logo.png" alt="raspberry pi icon" width="32"> [Raspberry Pi Test](https://github.com/pearsonkai/Raspberry-Pi-Test)
 - Small test space to play with a Raspberry Pi Pico 2 W
 - Basic C++ running loop (filling out a letter struct)
 - Planned to retire as a wake on LAN tool for my main desktop
